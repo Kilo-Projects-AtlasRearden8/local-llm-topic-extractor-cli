@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "topic-extractor"
+version = "0.1.0"
+description = "Local-first CLI that extracts topics, keywords, and reading level from local text files through a configurable OpenAI-compatible endpoint (default Ollama). No API keys required."
+requires-python = ">=3.9"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Asdale Dynamics, LLC"}]
+
+[project.scripts]
+topic-extractor = "topic_extractor.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["topic_extractor*"]
